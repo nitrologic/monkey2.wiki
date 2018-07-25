@@ -5,10 +5,10 @@ Welcome to the monkey2 wiki!
 # Mojo
 
 * [[Mojo]]
-* [[MojoApp]]
-* [[MojoAudio]]
-* [[MojoGraphics]]
-* [[MojoInput]]
+ * [[mojo.app]]
+ * [[mojo.audio]]
+ * [[mojo.graphics]]
+ * [[mojo.input]]
 * [[MojoX]]
 * [[Mojo3D]]
 
