@@ -15,7 +15,7 @@ sounds/sound1.wav
 sounds/sound2.wav
 ```
 
-@#### Importing Assets
+#### Importing Assets
 
 Import assets for use in your project by using an Import directive.
 
@@ -43,7 +43,7 @@ When importing entire folders, Make sure to include the trailing slash at the en
 
 These import directives can go anywhere in your source file, but standard practice is to put them at the top of the file.
 
-@#### Using Imported Assets
+#### Using Imported Assets
 
 Once you've imported your assets, you can reference them by prefixing the imported filename with `asset::`
 This allows you to use them with a function or method that asks for a String path to a file.
@@ -65,7 +65,7 @@ Local image2:Image = Image.Load("asset::image2.png")
 ```
 
 
-@#### Importing into a subfolder with "@/"
+#### Importing into a subfolder with "@/"
 
 If you want to maintain a folder structure when importing, you can specify a target subfolder with `@/target/path/` after the path in the import directive.
 

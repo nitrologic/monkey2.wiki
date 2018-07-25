@@ -5,7 +5,7 @@
 
 All identifiers declared in a monkey2 program file end up inside a 'namespace'. Namespaces are hierarchical, so in addition to identifiers declared by monkey2 code, namespaces can also contain other namespaces.
 
-@#### Declaring namespaces
+#### Declaring namespaces
 
 You control which namespace the identifiers declared in a monkey2 file go with the namespace directive:
 
@@ -22,7 +22,7 @@ The 'dot' separator indicates the namespace hierarchy, eg: `monkey.types` is a '
 
 If no namespace is specified in a program file, the identifiers go into a default namespace. This is not recommended though, as the default namespace has no name - so anything inside the default namespace cannot be 'seen' by anything outside.
 
-@#### Accessing namespaces
+#### Accessing namespaces
 
 Code can access an identifier in a namespace by prefixing the identifier with the namespace path, eg:
 
@@ -44,7 +44,7 @@ Function Main()
 End
 ```
 
-@#### The Using directive
+#### The Using directive
 
 To make it easier to deal with long or complex namespace paths, the using directive provides a way to add namespace 'search paths' for locating identifiers. The using directive looks like this:
 

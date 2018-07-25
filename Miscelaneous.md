@@ -3,7 +3,7 @@
 
 ### Miscellaneous
 
-@#### Inline Code comments
+#### Inline Code comments
 
 Inline comments can be done with the `'` character.
 ```
@@ -12,7 +12,7 @@ Print "hello!" 'this line prints hello! on the output console
 
 Multiline comments can be made with the `#Rem` preprocessor. See [[language-reference.preprocessor|preprocessor]]
 
-@#### Line breaks in code
+#### Line breaks in code
 
 Lines can currently only be split after ‘[‘, ‘(‘ or ‘,’ tokens.
 
@@ -27,7 +27,7 @@ Local myarray2:String[,] = New String[
     10]
 ```
 
-@#### Print
+#### Print
 
 Writes a String or a numeric value to the output console.
 
@@ -36,14 +36,14 @@ Print "Hello world" 'printing a String
 Print myFloat 'printing a Float
 ```
 
-@#### $ Hexadecimal
+#### $ Hexadecimal
 
 Hexadecimal numbers can be entered using the $ symbol
 ```
 Local i:=$A0F
 ```
 
-@#### File privacy levels
+#### File privacy levels
 
 Privacy levels can be set at file scope:
 

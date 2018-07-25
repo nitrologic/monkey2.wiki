@@ -7,7 +7,7 @@ Expressions are formed by combining operators with operands, with the operands t
 
 All expressions have a 'type', for example, the type of the expression '5' is 'Int'. The type of an expression depends on the type of its operands.
 
-@#### Operators
+#### Operators
 
 | Operator			| Description					| Precedence
 |:------------------|:------------------------------|:--------------
@@ -70,12 +70,12 @@ The safe member access operator allows you to safely access members of a possibl
 
 The 'Elvis operator' is a binary operator that returns its left hand argument if it is non-null, otherwise it returns its right hand argument. It is similar to 'X<>Null ? X Else Null' except that 'X' is only evaluted once.
 
-@#### Type conversions
+#### Type conversions
 
 The Cast<> operator can be used to convert a value of one type to a value of a different type. The syntax of cast is: `Case<`_Type_`>(`_Expression_`)`.
 
 
-@#### Type balancing
+#### Type balancing
 
 When evaluating an operator's operands, it is sometimes necessary to adjust the type of one or both operands.
 
@@ -99,7 +99,7 @@ When evaluating the operands of the `&`, `|` and `^` integer operators, both ope
 When evaluating the operand of the `Shl` and `Shr` integer operators, the left-hand-side must be an integral type, while the right-hand-side 'shift amount' operand is converted to Int.
 
 
-@#### Operator overloading
+#### Operator overloading
 
 Operator overloading allows you to customize the behavior of the built-in monkey2 operators for classes and structs.
 

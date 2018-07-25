@@ -22,7 +22,7 @@ Local funcs:Int()[]			'One dimensional array of functions of type Int().
 Local stacks:Stack<Int>[]	'One dimensional array of stacks of type Int.
 ```
 
-@#### Creating arrays
+#### Creating arrays
 
 Declaring an array does not actually create an array. To do that you must use the `New` operator.
 
@@ -48,7 +48,7 @@ Local flts:=New Float[]( 1.0,3,5.1,7,9.2 )	'Creates a 5 element float array init
 Local flts2:=New Float[2,2]( 1,2,3,4 )		'Creates a 2x2 element float array initialized to 1,2,3,4
 ```
 
-@#### Iterating through arrays
+#### Iterating through arrays
 
 You can iterate through the elements of an array using `Eachin`, eg:
 
@@ -59,7 +59,7 @@ For Local i:=Eachin arr
 Next
 ```
 
-@#### Slicing arrays
+#### Slicing arrays
 
 One dimensional arrays can be sliced using the `Slice` method, eg:
 
@@ -71,7 +71,7 @@ ints=ints.Slice( 1,4 )	'ints now contains 3,5,7
 For more information, see the [[Array.Slice]] API documentation.
 
 
-@#### Resizing arrays
+#### Resizing arrays
 
 One dimensional arrays can be resized using the `Resize` method, eg:
 

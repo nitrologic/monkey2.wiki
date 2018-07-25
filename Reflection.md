@@ -9,7 +9,7 @@ To use reflection in your code, you first need to import the reflection module.
 #Import "<reflection>"
 ```
 
-@#### Typeof and TypeInfo
+#### Typeof and TypeInfo
 
 The Typeof operator return a TypeInfo object, that contains various properties and methods for inspecting types at runtime. There are 2 ways to use Typeof:
 
@@ -64,7 +64,7 @@ To get an array of ALL named types:
 `Function TypeInfo.GetTypes:TypeInfo[]()`
 
 
-@#### DeclInfo objects
+#### DeclInfo objects
 
 TypeInfo objects for namespaces and classes also contain a set of DeclInfo objects. A DeclInfo represents the member declarations inside of a namespace or class. Currently, only global, field, method and function members are supported. DeclInfo objects also have a To:String operator to help with debugging.
 
@@ -104,7 +104,7 @@ Local ctor:=type.GetDecl( "New",Typeof<Void()> )
 This will return the default constructor for MyClass, assuming there is one.
 
 
-@#### Getting and setting variables
+#### Getting and setting variables
 
 Member decls that represent variables (ie: fields and globals) can be read and written using the DeclInfo.Get and Decl.Info.Set methods:
 
@@ -132,7 +132,7 @@ The second parameter of Set is a variant, and is the value to assign to the vari
 Note that since any value can be cast to a variant, we can just provide the literal value '10' for Set and it will be implictly converted to a variant for us. On the other hand, we must explicitly cast the result of Get() from a variant back to the type of value we want.
 
 
-@#### Invoking methods and functions
+#### Invoking methods and functions
 
 To invoke methods and functions, use the DeclInfo.Invoke method:
 
@@ -157,7 +157,7 @@ The first parameter of Invoke is an object instance, which must be non-null for 
 The second parameter of Invoke is an array of variants that represents the parameters for the call. The types of these parameters must match the parameter types of the actual method or function exactly, or a runtime error will occur.
 
 
-@#### Limitations
+#### Limitations
 
 Currently, typeinfo is only generated for non-generic, non-extension, non-extern 100% pure monkey2 globals, fields, function, methods, classes and namespaces. You can still use other types (structs etc) with variants etc, but you wont be able to inspect their members.
 

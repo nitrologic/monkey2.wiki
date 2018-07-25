@@ -3,7 +3,7 @@
 
 ### Functions
 
-@#### Global functions
+#### Global functions
 
 To declare a global function:
 
@@ -18,7 +18,7 @@ _ReturnType_ defaults to `Void` if omitted.
 _Parameters_ is a comma separated list of parameter declarations.
 
 
-@#### Class methods
+#### Class methods
 
 The syntax for declaring a class method is:
 
@@ -39,7 +39,7 @@ If a method is declared `Final` or `Override Final`, it cannot be overriden by a
 By default, class methods are final.
 
 
-@#### Lambda functions
+#### Lambda functions
 
 To declare a lambda function:
 
@@ -72,7 +72,7 @@ End )
 Note the closing `)` after the `End` to match the opening `(` after `SomeFunc`.
 
 
-@#### Function values
+#### Function values
 
 Monkey2 supports 'first class' functions.
 

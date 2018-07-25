@@ -47,7 +47,7 @@ You cannot declare the following inside extern blocks:
 * Operator methods
 
 
-@#### Extern symbols
+#### Extern symbols
 
 By default, monkey2 will use the name of an extern declaration as its 'symbol'. That is, when monkey2 code that refers to an extern declaration is compiled, it will use the name of the declaration directly in the generated output code.
 
@@ -65,7 +65,7 @@ Class Actor="mylib::Actor"
 End
 ```
 
-@#### Extern classes
+#### Extern classes
 
 Extern classes are assumed by default to be *real* monkey2 classes - that is, they must extend the native bbObject class. 
 

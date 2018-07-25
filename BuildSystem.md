@@ -16,7 +16,7 @@ The build system also allows you to import several types of non-monkey2 files in
 Import directives can appear any where in a monkey2 source file, but it's generally tidiest if they are placed at the top of the file.
 
 
-@#### System Imports
+#### System Imports
 
 System files are files that are generally provided with the compiler toolset, and that the compiler and/or linker are configured to find automatically. Monkey2 recognizes the following system file types:
 
@@ -43,7 +43,7 @@ This will import the monkey2 'std' module. This is effectively the same as:
 `#Import "<std.monkey2>"`
 
 
-@#### Local Imports
+#### Local Imports
 
 Local files are files that are located relative to the monkey2 file that imports them.
 

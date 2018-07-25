@@ -3,7 +3,7 @@
 
 ### Modules and Applications
 
-@#### Creating modules
+#### Creating modules
 
 A module consists of a sub-directory inside the top level '/modules/' directory, that contains a 'root' monkey2 file with the same name as the sub-directory and a 'module.json' file , eg:
 
@@ -65,7 +65,7 @@ Since modules can't have cyclic dependencies, Mains will always execute in the c
 
 You can use the `Internal` keyword at class or file scope to declare module internal accessibility. 
 
-@#### Importing modules
+#### Importing modules
 
 Once built, a module can be imported into other modules using 'import', eg:
 
@@ -74,7 +74,7 @@ Once built, a module can be imported into other modules using 'import', eg:
 ```
  
 
-@#### Applications
+#### Applications
 
 An application is really just a special type of module. It doesn't have to reside in the '/modules/' directory, can't be imported by other modules and produces executable files instead of archives, but is otherwise dealt with just like a module.
 

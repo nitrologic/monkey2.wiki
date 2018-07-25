@@ -3,7 +3,7 @@
 
 ### Built-in data types
 
-@#### Primitive types
+#### Primitive types
 
 The following primtive types are supported:
 
@@ -25,7 +25,7 @@ The following primtive types are supported:
 | `Object`	| Base type of all objects.
 
 
-@#### Compound types
+#### Compound types
 
 The following compound types are supported:
 
@@ -40,7 +40,7 @@ Array types can have more than one dimension, for example: `[,]` declares a 2D a
 The parameter types for a function type can optionally include an identifier prefix, for example: `MyFunction:Int( arg:Int )`. The prefix must be a valid identifier but is otherwise ignored.
 
 
-@#### Implicit type conversions
+#### Implicit type conversions
 
 These type conversions are performed automatically:
 
@@ -67,7 +67,7 @@ When floating point values are converted to integral values, the fractional part
 When bools are converted to strings, the result will be either "True" or "False".
 
 
-@#### Explicit type conversions 
+#### Explicit type conversions 
 
 Some type conversions must be explicitly performed using the 'cast' operator. The cast operator has the syntax:
 

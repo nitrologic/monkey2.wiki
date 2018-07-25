@@ -3,7 +3,7 @@
 
 ### Loop statements
 
-@#### While
+#### While
 
 The `While` loop allows you to execute a block of statements repeatedly while a boolean expression evaluates to true.
 
@@ -21,7 +21,7 @@ The syntax for the `While` loop is:
 
 `Exit` and `Continue` may be used within a While loop to abruptly terminate or continue loop execution.
 
-@#### Repeat
+#### Repeat
 
 Like the `While` loop, the `Repeat` loop also allows you to execute a block of statement repeatedly while a boolean expression evaluates to true.
 
@@ -45,7 +45,7 @@ The syntax for `Repeat`/`Until` loops is:
 
 `Exit` and `Continue` may be used within a Repeat loop to abruptly terminate or continue loop execution.
 
-@#### For
+#### For
 
 A numeric `For` loop will continue executing until the value of a numeric index variable reaches an exit value.
 
@@ -77,7 +77,7 @@ If omitted, StepValue defaults to 1.
 
 `Exit` and `Continue` may be used within a numeric For loop to abruptly terminate or continue loop execution.
 
-@#### For Eachin
+#### For Eachin
 
 A `For` `EachIn` loop allows you to iterate through the elements of a collection.
 
@@ -103,10 +103,10 @@ If Collection is a string, the loop will iterate through each character code of 
 
 If Collection is an object, it must implement the [[std:std.collections.IContainer]] interface.
 
-@#### Exit
+#### Exit
 
 `Exit` can be used within `While`, `Repeat` and `For` loops to abruptly exit the loop before the loop termination condition has been met.
 
-@#### Continue
+#### Continue
 
 Continue can be used within `While`, `Repeat` and `For` loops to force the loop to abruptly skip to the next loop iteration, skipping over any statements that may be remaining in the current loop iteration.

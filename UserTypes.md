@@ -3,7 +3,7 @@
 
 ### User defined types
 
-@#### Classes
+#### Classes
 
 A class is a kind of 'blueprint' for creating objects at runtime.
 
@@ -31,7 +31,7 @@ Once you have declared a class, you can create objects (or 'instances') of that 
 Classes are 'reference types', meaning that class instances are really just a 'handle' or 'pointer' to the actual class data.
 
 
-@#### Structs
+#### Structs
 
 Structs are similar classes, but differ in several important ways:
 
@@ -54,7 +54,7 @@ To declare a struct:
 A struct can contain const, global, field, method and function declaratins, as well as other user defined types.
 
 
-@#### Interfaces
+#### Interfaces
 
 To declare an interface:
 
@@ -71,7 +71,7 @@ An interface can contain consts, globals, fields, methods, functions and other u
 Interface methods are always 'abstract' and cannot declare any code.
 
 
-@#### Fields
+#### Fields
 
 Fields are variables that live inside the memory allocated for an instance of a class or struct. To declare a field variable:
 
@@ -88,7 +88,7 @@ Fields are variables that live inside the memory allocated for an instance of a 
 For struct fields, _Expression_ must not contain any code that has side effects.
 
 
-@#### Methods
+#### Methods
 
 To declare a method:
 
@@ -113,7 +113,7 @@ _Modifiers_ can only be used with class methods, and can be one of:
 Methods are 'Final' by default.
 
 
-@#### Properties
+#### Properties
 
 To declare a read/write property:
 
@@ -141,7 +141,7 @@ To declare a write only property:
 `End`
 </div>
 
-@#### Conversion Operators
+#### Conversion Operators
 
 You can also add 'conversion operators' to classes and structs. These allow you to convert from a custom class or struct type to an unrelated type, such as another class or struct type, or a primitive type such as String.
 
@@ -189,7 +189,7 @@ Print v
 
 We no longer need to use '.ToString()' when printing the string. Since Print() takes a string argument, and Vec2 has a conversion operator that returns a string, the conversion operator is automatically called for you.
 
-@#### Extensions
+#### Extensions
 
 Extensions allow you to add extra methods and functions to existing classes or structs. Fields cannot be added this way. Private members cannot be accessed by extensions.
 ```
@@ -205,7 +205,7 @@ Struct Foo Extension
 End
 ```
 
-@#### Encapsulation
+#### Encapsulation
 
 There are three levels of encapsulation for class and struct members:
 
@@ -236,7 +236,7 @@ Class Foo
 End
 ```
 
-@#### Alias
+#### Alias
 
 An `Alias` allows you to create a synonym for a previously declared type.
 

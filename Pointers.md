@@ -10,7 +10,7 @@ You must have access to the memory you're trying to reach or you'll have a (fata
 
 A pointer should not point to a class instance. To get a pointer to your class object, you'll have to cast it to `Void Ptr`. See example below.
 
-@#### Declarations
+#### Declarations
 
 Use the `Ptr` keyword to declare a pointer.
 
@@ -21,7 +21,7 @@ Local myPtr:int Ptr
 Local anotherPtr:Void Ptr
 ```
 
-@#### Referencing
+#### Referencing
 
 Use the `VarPtr` operator to reference a pointer
 
@@ -33,7 +33,7 @@ myPtr=VarPtr i
 ```
 The myPtr pointer now points to the variable i
 
-@#### Dereferencing with []
+#### Dereferencing with []
 
 You can access the pointed value(s) with the `[]` index operator
 
@@ -47,7 +47,7 @@ Print myPtr[0]
 Will print 1, the value of `i`.
 Note you can use pointer arithmetics with the index operator(`[]`) but you have to be sure you have access to that part of the memory or you'll get a memory access violation!
 
-@#### Dereferencing with ->
+#### Dereferencing with ->
 
 You can access a struct's fields, methods,.. with the `->` operator. It is equivalent to `[0].`. Note that creating a pointer to class is prohibited.
 
@@ -66,7 +66,7 @@ End
 ```
 will show the value of the struct's field `i`
 
-@#### Casting
+#### Casting
 
 You can Cast a pointer and do some explicit conversions with the `Cast` operator.
 

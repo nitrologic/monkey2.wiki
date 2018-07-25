@@ -3,7 +3,7 @@
 
 ### Error handling
 
-@#### Exceptions
+#### Exceptions
 
 A Try/Catch block is an error-handling construct that allows custom code to be executed in situations which may otherwise cause undesirable behaviour.
 
