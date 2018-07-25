@@ -3,7 +3,7 @@
 
 ### Graphics and Rendering
 
-@#### Canvases
+#### Canvases
 
 All rendering in mojo is performed using [[Canvas]] objects.
 
@@ -36,7 +36,7 @@ There are 2 ways to obtain a canvas object:
 * You can also create a canvas for rendering directly to an image. In this case, it is important to flush the canvas once you have finished drawing to it.
 
 
-@#### Images
+#### Images
 
 An [[Image]] is a rectangular region of pixels that can be drawn to a canvas.
 
@@ -45,12 +45,12 @@ An image can be loaded from a file using the [[Image.Load]] function or construc
 You can also render to an image using a canvas object.
 
 
-@#### Fullscreen mode
+#### Fullscreen mode
 
 To render fullscreen, you must place your apps main window into fullscreen mode. Use [[Window.BeginFullscreen]] to enter fullscreen mode and [[Window.EndFullscreen]] to leave fullscreen mode.
 
 
-@#### Virtual resolution
+#### Virtual resolution
 
 You can also render at a fixed virtual (or 'logical') resolution, and allow mojo to scale up rendering operations to the actual resolution.
 
@@ -96,7 +96,7 @@ End
 ```
 
 
-@#### 2D Lighting
+#### 2D Lighting
 
 A canvas also supports 2d lighting with bumpmapping and specular effects.
 

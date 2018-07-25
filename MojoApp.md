@@ -3,7 +3,7 @@
 
 ### Application framework
 
-@#### Initialization and the event loop
+#### Initialization and the event loop
 
 To initialize mojo, you need to do at least 3 things:
 
@@ -21,7 +21,7 @@ Once the app is running, mojo runs a simple event loop that looks like this:
 
 The app will continue executing the event loop until [[AppInstance.Terminate|App.Terminate]] is called.
 
-@#### Subclassing Window
+#### Subclassing Window
 
 Subclassing the app Window class is easy - just extend the [[Window]] class.
 
@@ -31,7 +31,7 @@ The OnRender method is called when the app needs to be rendered, and is passed a
 
 In addition, you may also want to override the [[Window.OnWindowEvent]] method to handle window close, resize etc events.
 
-@#### Handling user input
+#### Handling user input
 
 There are 2 main ways to handle user input, via the [[View.OnKeyEvent]] and [[View.OnMouseEvent]] event handlers or using the
 [[input.Keyboard]] and [[input.Mouse]] devices.
@@ -40,7 +40,7 @@ Key and mouse events are sent to your app as soon they are processed by the even
 any time.
 
 
-@#### A minimal mojo app.
+#### A minimal mojo app.
 
 Ok, time to put it all together!
 

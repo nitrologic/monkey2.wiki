@@ -2,6 +2,15 @@ Welcome to the monkey2 wiki!
 
 [[FAQ]]
 
+Mojo
+
+* [[Mojo]]
+* [[MojoApp]]
+* [[MojoAudio]]
+* [[MojoGraphics]]
+* [[MojoInput]]
+* [[MojoX]]
+
 Language
 
 * [[Arrays]]
