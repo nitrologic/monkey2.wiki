@@ -2,7 +2,7 @@ Welcome to the monkey2 wiki!
 
 [[FAQ]]
 
-Mojo
+# Mojo
 
 * [[Mojo]]
 * [[MojoApp]]
@@ -10,8 +10,13 @@ Mojo
 * [[MojoGraphics]]
 * [[MojoInput]]
 * [[MojoX]]
+* [[Mojo3D]]
 
-Language
+# Standard
+
+ * [[Standard]]
+
+# Language
 
 * [[Arrays]]
 * [[AssetManagement]]
