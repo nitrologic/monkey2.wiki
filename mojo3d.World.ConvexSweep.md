@@ -1,0 +1,3 @@
+_[[mojo3d:|mojo3d]]:[[mojo3d|mojo3d]].[[mojo3d.World|World]].ConvexSweep_
+##### Method ConvexSweep:[[mojo3d:mojo3d.RayCastResult|RayCastResult]]( collider:[[mojo3d:mojo3d.ConvexCollider|ConvexCollider]],castFrom:[[std:std.geom.AffineMat4f|std.geom.AffineMat4f]],castTo:[[std:std.geom.AffineMat4f|std.geom.AffineMat4f]],collisionMask:[[monkey:monkey.types.Int|Int]] )
+##### Method ConvexSweep:[[mojo3d:mojo3d.RayCastResult|RayCastResult]]( collider:[[mojo3d:mojo3d.ConvexCollider|ConvexCollider]],castFrom:[[std:std.geom.Vec3f|std.geom.Vec3f]],castTo:[[std:std.geom.Vec3f|std.geom.Vec3f]],collisionMask:[[monkey:monkey.types.Int|Int]] )

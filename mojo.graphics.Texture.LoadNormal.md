@@ -1,0 +1,2 @@
+_[[mojo:|mojo]]:[[mojo.graphics|mojo.graphics]].[[mojo.graphics.Texture|Texture]].LoadNormal_
+##### Function LoadNormal:[[mojo:mojo.graphics.Texture|Texture]]( path:[[monkey:monkey.types.String|String]],textureFlags:[[mojo:mojo.graphics.TextureFlags|TextureFlags]],specular:[[monkey:monkey.types.String|String]],specularScale:[[monkey:monkey.types.Float|Float]]=1,flipNormalY:[[monkey:monkey.types.Bool|Bool]]=true )

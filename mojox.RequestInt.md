@@ -1,0 +1,2 @@
+_[[mojox:|mojox]]:[[mojox|mojox]].RequestInt_
+##### Function RequestInt:[[monkey:monkey.types.Long|Long]]( message:[[monkey:monkey.types.String|String]]="Enter an integer:",title:[[monkey:monkey.types.String|String]]="Integer requester",init:[[monkey:monkey.types.Long|Long]]=0,canceled:[[monkey:monkey.types.Long|Long]]=0,min:[[monkey:monkey.types.Long|Long]]=-1000000,max:[[monkey:monkey.types.Long|Long]]=1000000 )

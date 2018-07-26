@@ -1,0 +1,2 @@
+_[[mojox:|mojox]]:[[mojox|mojox]].[[mojox.document_container|document\_container]].create\_font_
+##### Method create\_font:[[monkey:monkey.types.Object|monkey.types.Object]]( faceName:[[monkey:monkey.types.String|String]],size:[[monkey:monkey.types.Int|Int]],weight:[[monkey:monkey.types.Int|Int]],style:[[litehtml:litehtml.font_style|litehtml.font_style]],decoration:[[monkey:monkey.types.Uint|UInt]],fm:[[litehtml:litehtml.font_metrics|litehtml.font_metrics]] Ptr )

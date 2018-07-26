@@ -1,0 +1,2 @@
+_[[mojo3d:|mojo3d]]:[[mojo3d|mojo3d]].[[mojo3d.ModelEXT|Model]].CreateTorus_
+##### Function CreateTorus:[[mojo3d:mojo3d.Model|Model]]( outerRadius:[[monkey:monkey.types.Float|Float]],innerRadius:[[monkey:monkey.types.Float|Float]],outerSegs:[[monkey:monkey.types.Int|Int]],innerSegs:[[monkey:monkey.types.Int|Int]],material:[[mojo3d:mojo3d.Material|Material]],parent:[[mojo3d:mojo3d.Entity|Entity]]=Null )

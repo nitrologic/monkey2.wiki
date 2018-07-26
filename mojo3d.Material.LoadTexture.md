@@ -1,0 +1,3 @@
+_[[mojo3d:|mojo3d]]:[[mojo3d|mojo3d]].[[mojo3d.Material|Material]].LoadTexture_
+##### Function LoadTexture:[[mojo:mojo.graphics.Texture|mojo.graphics.Texture]]( path:[[monkey:monkey.types.String|String]],textureFlags:[[mojo:mojo.graphics.TextureFlags|mojo.graphics.TextureFlags]],flipy:[[monkey:monkey.types.Bool|Bool]]=false )
+##### Function LoadTexture:[[mojo:mojo.graphics.Texture|mojo.graphics.Texture]]( path:[[monkey:monkey.types.String|String]],name:[[monkey:monkey.types.String|String]],textureFlags:[[mojo:mojo.graphics.TextureFlags|mojo.graphics.TextureFlags]],flipy:[[monkey:monkey.types.Bool|Bool]]=false )

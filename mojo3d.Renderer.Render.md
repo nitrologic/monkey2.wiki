@@ -1,0 +1,2 @@
+_[[mojo3d:|mojo3d]]:[[mojo3d|mojo3d]].[[mojo3d.Renderer|Renderer]].Render_
+##### Method Render:Void( target:[[mojo:mojo.graphics.RenderTarget|mojo.graphics.RenderTarget]],targetSize:[[std:std.geom.Vec2i|std.geom.Vec2i]],viewport:[[std:std.geom.Recti|std.geom.Recti]],scene:[[mojo3d:mojo3d.Scene|Scene]],viewMatrix:[[std:std.geom.AffineMat4f|std.geom.AffineMat4f]],projMatrix:[[std:std.geom.Mat4f|std.geom.Mat4f]],near:[[monkey:monkey.types.Float|Float]],far:[[monkey:monkey.types.Float|Float]] )
