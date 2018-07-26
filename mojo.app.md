@@ -8,7 +8,7 @@ _[[mojo:|mojo]]:mojo.app_
 
 | Structs | |
 |:---|:---|
-| [[mojo.app.DisplayMode]] | Display mode structure. |
+| [mojo.app.DisplayMode](DisplayMode]) | Display mode structure. |
 
 | Classes | |
 |:---|:---|
