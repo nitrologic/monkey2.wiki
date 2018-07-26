@@ -3,12 +3,12 @@ _[[mojo:|mojo]]:mojo.app_
 
 | Enums | |
 |:---|:---|
-| [[EventType|mojo.app.EventType]] | Event types. |
-| [[WindowFlags]] | Window creation flags. |
+| [[mojo.app.EventType]] | Event types. |
+| [[mojo.app.WindowFlags]] | Window creation flags. |
 
 | Structs | |
 |:---|:---|
-| [[DisplayMode]] | Display mode structure. |
+| [[mojo.app.DisplayMode]] | Display mode structure. |
 
 | Classes | |
 |:---|:---|
