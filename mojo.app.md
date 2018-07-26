@@ -3,7 +3,7 @@ _[[mojo:|mojo]]:mojo.app_
 
 | Enums | |
 |:---|:---|
-| [[EventType]] | Event types. |
+| [[EventType|mojo.app.EventType]] | Event types. |
 | [[WindowFlags]] | Window creation flags. |
 
 | Structs | |
