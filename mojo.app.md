@@ -8,27 +8,27 @@ _[[mojo:|mojo]]:mojo.app_
 
 | Structs | |
 |:---|:---|
-| [mojo.app.DisplayMode](DisplayMode]) | Display mode structure. |
+| [DisplayMode](mojo.app.DisplayMode) | Display mode structure. |
 
 | Classes | |
 |:---|:---|
-| [[AppInstance]] | The AppInstance class. |
-| [[Event]] | The Event class. |
-| [[GLWindow]] |  |
-| [[KeyEvent]] | The KeyEvent class. |
-| [[MouseEvent]] | The MouseEvent class. |
-| [[Skin]] |  |
-| [[Style]] | The Style class. |
-| [[Theme]] |  |
-| [[TouchEvent]] | The TouchEvent class. |
-| [[View]] | The View class. |
-| [[Window]] | The Window class. |
-| [[WindowEvent]] | The WindowEvent class. |
+| [AppInstance](mojo.app.AppInstance) | The AppInstance class. |
+| [Event](mojo.app.Event) | The Event class. |
+| [GLWindow](mojo.app.GLWindow) |  |
+| [KeyEvent](mojo.app.KeyEvent) | The KeyEvent class. |
+| [MouseEvent](mojo.app.MouseEvent) | The MouseEvent class. |
+| [Skin](mojo.app.Skin) |  |
+| [Style](mojo.app.Style) | The Style class. |
+| [Theme](mojo.app.Theme) |  |
+| [TouchEvent](mojo.app.TouchEvent) | The TouchEvent class. |
+| [View](mojo.app.View) | The View class. |
+| [Window](mojo.app.Window) | The Window class. |
+| [WindowEvent](mojo.app.WindowEvent) | The WindowEvent class. |
 
 | Globals | |
 |:---|:---|
-| [[App]] | The global AppInstance instance. |
+| [App](mojo.app.App) | The global AppInstance instance. |
 
 | Extensions | |
 |:---|:---|
-| [[ResourceManagerEXT]] |  |
+| [ResourceManagerEXT](mojo.app.ResourceManagerEXT) |  |
