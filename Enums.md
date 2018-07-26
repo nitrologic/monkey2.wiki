@@ -7,7 +7,7 @@ An enum is a user defined data type that contains a set of named integer constan
 
 Unintialized enum members are automatically assigned constant integer values starting with 0 and increasing by 1 for each successive enum member:
 
-```
+```monkey
 Enum MyEnum
 	A,B,C			'A, B, C will be assigned the values 0, 1, 2.
 	D,E,F			'D, E, F will be assigned the values 4, 5, 6.
@@ -16,7 +16,7 @@ End
 
 You can also initialize enum members with a constant integer value:
 
-```
+```monkey
 Enum MyEnum
 	A=10,B=20,C=30	'A, B, C will be assigned the values 10,20,30
 	D,E,F			'D, E, F will be assigned the values 31, 32, 33.
@@ -25,7 +25,7 @@ End
 
 Enum members are accessed using the 'dot' operator:
 
-```
+```monkey
 Local e:MyEnum=MyEnum.A
 ```
 
