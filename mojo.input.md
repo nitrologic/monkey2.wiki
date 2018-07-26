@@ -1,10 +1,27 @@
+_[[mojo:|mojo]]:mojo.input_
+##### Namespace mojo.input
 
-@manpage User input
+| Aliases | |
+|:---|:---|
+| [[JoystickDevice|JoystickDevice]] | Type alias for compatibility. |
 
-To handle keyboard input, an app can either handle KeyEvent events by overriding the [[View.OnKeyEvent]] method, or poll the [[KeyboardDevice]] directly using the global [[Keyboard]] const.
+| Enums | |
+|:---|:---|
+| [[JoystickHat|JoystickHat]] | Joystick hat directions. |
+| [[Key|Key]] | Key codes. |
+| [[Modifier|Modifier]] | Modifier masks. |
+| [[MouseButton|MouseButton]] | Mouse buttons. |
+| [[MouseCursor|MouseCursor]] | Mouse system cursors. |
 
-To handle mouse input, an app can either handle MouseEvent events by overriding the [[View.OnMouseEvent]] method, or poll the [[MouseDevice]] directly using the global [[Mouse]] const.
+| Classes | |
+|:---|:---|
+| [[Joystick|Joystick]] | The Joystick class. |
+| [[KeyboardDevice|KeyboardDevice]] | The KeyboardDevice class. |
+| [[MouseDevice|MouseDevice]] | The MouseDevice class. |
+| [[TouchDevice|TouchDevice]] | The TouchDevice class. |
 
-To handle touch input, an app can poll the [[TouchDevice]] directly using the global [[Touch]] const.
-
-
+| Consts | |
+|:---|:---|
+| [[Keyboard|Keyboard]] | Global instance of the KeyboardDevice class. |
+| [[Mouse|Mouse]] | Global instance of the MouseDevice class. |
+| [[Touch|Touch]] | Global instance of the TouchDevice class. |
